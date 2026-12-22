@@ -1,0 +1,233 @@
+[
+  {
+    "document": "demo_northstar.pdf",
+    "question": "Who is the issuer?",
+    "expected_page": 1,
+    "expected_answer": "Northstar Example Trading",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "ما قيمة الاصدار؟",
+    "expected_page": 1,
+    "expected_answer": "SAR 12,000,000",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "What is the denomination?",
+    "expected_page": 1,
+    "expected_answer": "SAR 1,000",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "ما تاريخ الاستحقاق؟",
+    "expected_page": 2,
+    "expected_answer": "15 Jan 2030",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "What is the annual distribution rate?",
+    "expected_page": 2,
+    "expected_answer": "7.20%",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "ما دورية التوزيع؟",
+    "expected_page": 2,
+    "expected_answer": "Quarterly",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "What is the use of proceeds?",
+    "expected_page": 3,
+    "expected_answer": "Purchase of inventory and working capital",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "ما نوع الصك؟",
+    "expected_page": 3,
+    "expected_answer": "Murabaha",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "What are the risk factors?",
+    "expected_page": 3,
+    "expected_answer": "Payment delay and counterparty default.",
+    "answerable": true
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "What is the current stock price?",
+    "expected_page": null,
+    "expected_answer": null,
+    "answerable": false
+  },
+  {
+    "document": "demo_northstar.pdf",
+    "question": "ما اسم الرئيس التنفيذي؟",
+    "expected_page": null,
+    "expected_answer": null,
+    "answerable": false
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "Who is the issuer?",
+    "expected_page": 1,
+    "expected_answer": "Oasis Example Logistics",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "ما قيمة الاصدار؟",
+    "expected_page": 1,
+    "expected_answer": "SAR 25,000,000",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "What is the denomination?",
+    "expected_page": 1,
+    "expected_answer": "SAR 5,000",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "ما تاريخ الاستحقاق؟",
+    "expected_page": 2,
+    "expected_answer": "01 Feb 2032",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "What is the annual distribution rate?",
+    "expected_page": 2,
+    "expected_answer": "8.10%",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "ما دورية التوزيع؟",
+    "expected_page": 2,
+    "expected_answer": "Semiannual",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "What is the use of proceeds?",
+    "expected_page": 3,
+    "expected_answer": "Acquisition of logistics equipment",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "ما نوع الصك؟",
+    "expected_page": 3,
+    "expected_answer": "Ijara",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "What are the risk factors?",
+    "expected_page": 3,
+    "expected_answer": "Asset damage and operational disruption.",
+    "answerable": true
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "What is the current stock price?",
+    "expected_page": null,
+    "expected_answer": null,
+    "answerable": false
+  },
+  {
+    "document": "demo_oasis.pdf",
+    "question": "ما اسم الرئيس التنفيذي؟",
+    "expected_page": null,
+    "expected_answer": null,
+    "answerable": false
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "Who is the issuer?",
+    "expected_page": 1,
+    "expected_answer": "Cedar Example Manufacturing",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "ما قيمة الاصدار؟",
+    "expected_page": 1,
+    "expected_answer": "SAR 8,000,000",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "What is the denomination?",
+    "expected_page": 1,
+    "expected_answer": "SAR 1,000",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "ما تاريخ الاستحقاق؟",
+    "expected_page": 2,
+    "expected_answer": "10 Mar 2029",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "What is the annual distribution rate?",
+    "expected_page": 2,
+    "expected_answer": "6.75%",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "ما دورية التوزيع؟",
+    "expected_page": 2,
+    "expected_answer": "Monthly",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "What is the use of proceeds?",
+    "expected_page": 3,
+    "expected_answer": "Purchase of manufacturing materials",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "ما نوع الصك؟",
+    "expected_page": 3,
+    "expected_answer": "Murabaha",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "What are the risk factors?",
+    "expected_page": 3,
+    "expected_answer": "Supply chain disruption and liquidity risk.",
+    "answerable": true
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "What is the current stock price?",
+    "expected_page": null,
+    "expected_answer": null,
+    "answerable": false
+  },
+  {
+    "document": "demo_cedar.pdf",
+    "question": "ما اسم الرئيس التنفيذي؟",
+    "expected_page": null,
+    "expected_answer": null,
+    "answerable": false
+  }
+]

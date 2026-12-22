@@ -1,0 +1,34 @@
+﻿document,question,expected_page,expected_answer,answerable,baseline_rank,hybrid_rank,answer_status,actual_answer,correct
+demo_northstar.pdf,Who is the issuer?,1,Northstar Example Trading,True,1,1,answered,Northstar Example Trading,True
+demo_northstar.pdf,ما قيمة الاصدار؟,1,"SAR 12,000,000",True,0,1,answered,"SAR 12,000,000",True
+demo_northstar.pdf,What is the denomination?,1,"SAR 1,000",True,1,1,answered,"SAR 1,000",True
+demo_northstar.pdf,ما تاريخ الاستحقاق؟,2,15 Jan 2030,True,0,1,answered,15 Jan 2030,True
+demo_northstar.pdf,What is the annual distribution rate?,2,7.20%,True,1,1,answered,7.20%,True
+demo_northstar.pdf,ما دورية التوزيع؟,2,Quarterly,True,0,1,answered,Quarterly,True
+demo_northstar.pdf,What is the use of proceeds?,3,Purchase of inventory and working capital,True,1,1,answered,Purchase of inventory and working capital,True
+demo_northstar.pdf,ما نوع الصك؟,3,Murabaha,True,0,1,answered,Murabaha,True
+demo_northstar.pdf,What are the risk factors?,3,Payment delay and counterparty default.,True,1,1,answered,Payment delay and counterparty default.,True
+demo_northstar.pdf,What is the current stock price?,,,False,0,0,not_found,No verified answer was found in the document.,True
+demo_northstar.pdf,ما اسم الرئيس التنفيذي؟,,,False,0,0,not_found,No verified answer was found in the document.,True
+demo_oasis.pdf,Who is the issuer?,1,Oasis Example Logistics,True,1,1,answered,Oasis Example Logistics,True
+demo_oasis.pdf,ما قيمة الاصدار؟,1,"SAR 25,000,000",True,0,1,answered,"SAR 25,000,000",True
+demo_oasis.pdf,What is the denomination?,1,"SAR 5,000",True,1,1,answered,"SAR 5,000",True
+demo_oasis.pdf,ما تاريخ الاستحقاق؟,2,01 Feb 2032,True,0,1,answered,01 Feb 2032,True
+demo_oasis.pdf,What is the annual distribution rate?,2,8.10%,True,1,1,answered,8.10%,True
+demo_oasis.pdf,ما دورية التوزيع؟,2,Semiannual,True,0,1,answered,Semiannual,True
+demo_oasis.pdf,What is the use of proceeds?,3,Acquisition of logistics equipment,True,1,1,answered,Acquisition of logistics equipment,True
+demo_oasis.pdf,ما نوع الصك؟,3,Ijara,True,0,1,answered,Ijara,True
+demo_oasis.pdf,What are the risk factors?,3,Asset damage and operational disruption.,True,1,1,answered,Asset damage and operational disruption.,True
+demo_oasis.pdf,What is the current stock price?,,,False,0,0,not_found,No verified answer was found in the document.,True
+demo_oasis.pdf,ما اسم الرئيس التنفيذي؟,,,False,0,0,not_found,No verified answer was found in the document.,True
+demo_cedar.pdf,Who is the issuer?,1,Cedar Example Manufacturing,True,1,1,answered,Cedar Example Manufacturing,True
+demo_cedar.pdf,ما قيمة الاصدار؟,1,"SAR 8,000,000",True,0,1,answered,"SAR 8,000,000",True
+demo_cedar.pdf,What is the denomination?,1,"SAR 1,000",True,1,1,answered,"SAR 1,000",True
+demo_cedar.pdf,ما تاريخ الاستحقاق؟,2,10 Mar 2029,True,0,1,answered,10 Mar 2029,True
+demo_cedar.pdf,What is the annual distribution rate?,2,6.75%,True,1,1,answered,6.75%,True
+demo_cedar.pdf,ما دورية التوزيع؟,2,Monthly,True,0,1,answered,Monthly,True
+demo_cedar.pdf,What is the use of proceeds?,3,Purchase of manufacturing materials,True,1,1,answered,Purchase of manufacturing materials,True
+demo_cedar.pdf,ما نوع الصك؟,3,Murabaha,True,0,1,answered,Murabaha,True
+demo_cedar.pdf,What are the risk factors?,3,Supply chain disruption and liquidity risk.,True,1,1,answered,Supply chain disruption and liquidity risk.,True
+demo_cedar.pdf,What is the current stock price?,,,False,0,0,not_found,No verified answer was found in the document.,True
+demo_cedar.pdf,ما اسم الرئيس التنفيذي؟,,,False,0,0,not_found,No verified answer was found in the document.,True

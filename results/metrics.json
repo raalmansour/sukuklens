@@ -1,0 +1,17 @@
+{
+  "dataset": "Three fictional PDFs; templated benchmark, not independent real-world validation",
+  "questions": 33,
+  "answerable": 27,
+  "unanswerable": 6,
+  "word_tfidf": {
+    "hit_at_3": 0.5556,
+    "mrr_at_3": 0.5556
+  },
+  "hybrid_tfidf": {
+    "hit_at_3": 1.0,
+    "mrr_at_3": 1.0
+  },
+  "exact_match_answerable": 1.0,
+  "abstention_accuracy": 1.0,
+  "llm_evaluated": false
+}

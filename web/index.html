@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SukukLens — Document intelligence</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brandmark" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div><strong>SukukLens</strong><small>Document intelligence</small></div>
+    </div>
+    <div class="sidebar-body">
+      <div class="section-label">DOCUMENTS</div>
+      <label class="upload" for="fileInput" tabindex="0">
+        <span class="upload-icon" aria-hidden="true">＋</span>
+        <span><b>Upload a PDF</b><small>Up to 10 MB · 40 pages</small></span>
+      </label>
+      <input id="fileInput" type="file" accept="application/pdf,.pdf" hidden>
+      <div id="uploadStatus" class="side-status" aria-live="polite"></div>
+      <div class="section-label examples-label">DEMO LIBRARY</div>
+      <div id="examples" class="example-list"></div>
+      <div class="sidebar-rule"></div>
+      <div class="section-label">ANSWER ENGINE</div>
+      <label class="mode-option"><input type="radio" name="mode" value="extractive" checked><span><b>Local extraction</b><small>Exact document fields</small></span></label>
+      <label class="mode-option"><input type="radio" name="mode" value="llm" id="llmMode" disabled><span><b>AI assistant</b><small>Context-grounded answers</small></span></label>
+      <div id="llmHelp" class="side-status">Optional API connection.</div>
+      <label class="consent hidden" id="externalLabel"><input type="checkbox" id="external"><span>Allow selected excerpts to be sent to the external API.</span></label>
+    </div>
+    <div class="sidebar-bottom"><a href="/docs" target="_blank" rel="noopener">API documentation <span>↗</span></a><small>Local research workspace</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> Document analysis</div><span id="modeBadge" class="status-chip"><i></i> Local evidence mode</span></header>
+    <div class="content">
+      <section class="document-heading">
+        <div class="doc-info">
+          <div class="doc-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 4h11l6 6v18H8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M19 4v6h6M12 15h9M12 20h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <div class="doc-text"><div class="doc-overline">CURRENT DOCUMENT <span id="docLabel" class="tag hidden">Synthetic example</span></div><h1 id="docTitle">Choose a document</h1><p id="docSubtitle">Load a sample to begin.</p></div>
+        </div>
+        <div id="stats" class="stats" aria-label="Document statistics"></div>
+      </section>
+      <div class="workspace">
+        <section class="query-column">
+          <article class="panel query-panel">
+            <div class="panel-heading"><div><h2>Ask the document</h2><p>Search the terms or ask the AI assistant.</p></div><span class="language">EN / AR</span></div>
+            <form id="askForm" class="question-form">
+              <label class="sr-only" for="question">Question about the document</label>
+              <textarea id="question" rows="2" maxlength="400" required placeholder="Ask about the issue amount, profit rate, maturity…"></textarea>
+              <div class="composer-bottom"><span id="charCount" class="char-count">0 / 400</span><button class="primary" id="askBtn" disabled>Ask <span aria-hidden="true">↗</span></button></div>
+            </form>
+            <div class="prompts" aria-label="Suggested questions">
+              <button class="suggest" data-question="What is the profit rate per annum?">Profit rate</button>
+              <button class="suggest" data-question="ما تاريخ الاستحقاق؟">تاريخ الاستحقاق</button>
+              <button class="suggest" data-question="What are the risk factors?">Risk factors</button>
+              <button class="suggest" data-question="لخص لي شروط الصكوك والمخاطر المرتبطة بها.">Summary</button>
+            </div>
+            <div class="answer-header"><span class="answer-symbol" aria-hidden="true">✦</span><h3>Answer</h3><button class="copy-button" id="copyAnswer" disabled>Copy</button></div>
+            <div id="answer" class="result empty" aria-live="polite"><p>Ask a question to see an answer and its source references here.</p></div>
+          </article>
+          <details class="panel terms-panel" id="termsPanel">
+            <summary><div><h2>Extracted terms</h2><p>Label-based financial field extraction</p></div><span class="disclosure">Show details</span></summary>
+            <div id="fields" class="terms"><div class="empty">No document loaded.</div></div>
+          </details>
+        </section>
+        <aside class="evidence-column">
+          <section class="panel evidence-panel">
+            <div class="panel-heading evidence-heading"><div><h2>Source evidence</h2><p>Passages retrieved from the PDF.</p></div><span id="sourceCount" class="count-badge">0</span></div>
+            <div id="sources" class="source-list"><div class="empty evidence-empty">Relevant passages appear here after you ask a question.</div></div>
+          </section>
+          <details class="panel benchmark-panel" id="benchmarkPanel">
+            <summary><div><h2>Retrieval benchmark</h2><p>Synthetic development evaluation</p></div><span class="disclosure">Show details</span></summary>
+            <div id="metrics" class="benchmark"></div>
+          </details>
+          <div class="disclaimer"><span aria-hidden="true">ⓘ</span><p>Research prototype. Verify values against the original PDF. Synthetic samples are not real offers. Not investment advice.</p></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="/assets/app.js"></script>
+</body>
+</html>
