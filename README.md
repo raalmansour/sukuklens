@@ -4,6 +4,12 @@ A bilingual Retrieval-Augmented Generation (RAG)
 application for analyzing sukuk and financial documents,
 with evidence-based answers and page-level citations.
 
+## Application Demo
+
+![SukukLens application demo](docs/Demo.png)
+
+Example using a publicly available Saudi Aramco sukuk document, showing evidence-based answers with page-level citations.
+
 ## Features
 
 - PDF ingestion and text extraction
